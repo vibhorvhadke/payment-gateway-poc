@@ -1,7 +1,7 @@
 package com.poc.pg.payment_service.service;
 
 import com.poc.pg.payment_service.client.BankClient;
-import com.poc.pg.payment_service.dto.BankAuthorizeRequest;
+import com.poc.pg.payment_service.client.dto.BankAuthorizeRequest;
 import com.poc.pg.payment_service.client.dto.BankOutcome;
 import com.poc.pg.payment_service.domain.entity.Payment;
 import com.poc.pg.payment_service.domain.entity.PaymentOrder;
