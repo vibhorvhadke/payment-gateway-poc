@@ -1,4 +1,4 @@
-package com.poc.pg.payment_service.client.dto;
+package com.poc.pg.payment_service.dto;
 
 public record BankAuthorizeResponse(
         String paymentRef,

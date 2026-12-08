@@ -2,6 +2,7 @@ package com.poc.pg.payment_service.client;
 
 import com.poc.pg.payment_service.client.dto.*;
 import com.poc.pg.payment_service.dto.BankAuthorizeRequest;
+import com.poc.pg.payment_service.dto.BankAuthorizeResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.client.SimpleClientHttpRequestFactory;
